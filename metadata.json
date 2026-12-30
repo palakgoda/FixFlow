@@ -1,0 +1,6 @@
+{
+  "name": "FixFlow",
+  "description": "AI-assisted web app to report water leaks and drain hazards, triage urgency, draft multilingual complaints, and track fixes on an interactive map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
